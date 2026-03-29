@@ -1,0 +1,15 @@
+{
+    "chat.tools.usagesTool.enabled": false,
+    "github.copilot.chat.customInstructionsInSystemMessage": false,
+    "github.copilot.chat.anthropic.useMessagesApi": false,
+    "go.testExplorer.concatenateMessages": false,
+    "code-runner.showExecutionMessage": false,
+    "chat.contextUsage.enabled": false,
+    "workbench.settings.showAISearchToggle": false,
+    "editor.suggest.showInlineDetails": true,
+    "editor.inlineSuggest.enabled": false,
+    "editor.inlineSuggest.suppressInSnippetMode": false,
+    "editor.screenReaderAnnounceInlineSuggestion": true,
+    "editor.inlineSuggest.edits.showLongDistanceHint": false,
+    "editor.inlineSuggest.experimental.emptyResponseInformation": false
+}
